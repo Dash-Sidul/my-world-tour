@@ -1,10 +1,19 @@
 import React, { useState } from 'react';
 
-const Country = ({country}) => {
-    console.log(country.flags.flags);
+const Country = ({country ,totalVisited, setTotalVisited, handleVisited}) => {
+    // console.log(country.flags.flags);
+    // console.log(country);
     const [add, setAdd] = useState(false)
     const handleClick = () =>{
         setAdd(!add)
+        handleVisited(country)
+        // if(!add){
+        //     setTotalVisited(totalVisited + 1)
+        // }
+        // else{
+        //     setTotalVisited(totalVisited - 1)
+        // }
+        // setAdd(!add)
     }
 
     return (
